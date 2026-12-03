@@ -2,6 +2,8 @@
 
 Jedna linia na artykuł. Sprawdzaj przed wyborem nowego tematu.
 
+Przed wyborem tematu przeczytaj [Plan publikacji artykułów](plan-publikacji-artykulow.md). Temat kontroli PIP w agencji zatrudnienia zajmuje slot 03.12.2026 o 09:00; przygotowane PL/EN/ES, trwa wdrożenie. Nie przygotowuj duplikatu. Potwierdzenie publikacji i adresy zostaną dopisane po kontroli produkcji.
+
 | data | slug | tytuł | źródło |
 |---|---|---|---|
 | 2026-09-21 | minimalna-stawka-2027 | Minimalna stawka godzinowa w 2027 r. — co zmienia się dla pracowników tymczasowych | przykład startowy |
