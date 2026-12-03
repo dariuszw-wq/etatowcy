@@ -2,7 +2,7 @@
 
 ## Priorytet: 3 grudnia 2026, godz. 09:00 Europe/Warsaw
 
-Status: PRZYGOTOWANE PL/EN/ES, oczekiwanie na wdrożenie i weryfikację publicznych adresów. Pracę rozpoczęto 03.12.2026 o 09:00 Europe/Warsaw.
+Status: OPUBLIKOWANE PL/EN/ES. Pracę rozpoczęto 03.12.2026 o 09:00 Europe/Warsaw; wdrożenie zakończone o 09:07:17, publiczne adresy i treść potwierdzone do 09:07:35.
 
 - Temat roboczy: „Kontrola PIP w agencji zatrudnienia — jak współpracować z inspektorem i uniknąć utrudniania kontroli”.
 - Slug: `kontrola-pip-agencja-zatrudnienia-utrudnianie`.
@@ -23,3 +23,13 @@ Status: PRZYGOTOWANE PL/EN/ES, oczekiwanie na wdrożenie i weryfikację publiczn
 - Ustawa o PIP: tekst ujednolicony Dz.U. 2024 poz. 1712 z wszystkimi zmianami wskazanymi w API, w tym Dz.U. 2026 poz. 473. Zweryfikowano art. 23–27 i 31. Zastrzeżenia: 7 dni od przedstawienia protokołu, przed podpisaniem, pisemnie.
 - Kodeks karny: tekst ujednolicony Dz.U. 2026 poz. 1342 z poz. 1466. Zweryfikowano art. 1, 8–9, 225 § 2. Doprecyzowano prasowe uproszczenie: przestępstwo może obejmować także utrudnianie, nie tylko udaremnienie.
 - Build: PASS. Strażnik SEO: PASS dla PL/EN/ES po dostosowaniu lokalnej kopii testu do rozpoznawania angielskiej i hiszpańskiej informacji o autorstwie i stanie prawnym. Oryginał skryptu sprawdza te elementy wyłącznie polskimi wyrażeniami; oryginalnego skryptu nie zmieniano. Ręczna kontrola treści i zgodności tłumaczeń: PASS.
+
+## Potwierdzenie publikacji
+
+- Commit artykułu: `e1798065c21ecb878b15770ff5706415f4c22b7c`.
+- Wdrożenie GitHub Pages: https://github.com/dariuszw-wq/etatowcy/actions/runs/47063599354 — SUCCESS (build i deploy).
+- PL: https://etatowcy.pl/pl/rynek-pracy/kontrola-pip-agencja-zatrudnienia-utrudnianie/
+- EN: https://etatowcy.pl/en/labour-market/kontrola-pip-agencja-zatrudnienia-utrudnianie/
+- ES: https://etatowcy.pl/es/mercado-laboral/kontrola-pip-agencja-zatrudnienia-utrudnianie/
+- Wszystkie adresy: HTTP 200; treść artykułu zgodna z lokalnym buildem, poprawny canonical i odnośniki hreflang, komplet trzech wpisów w publicznej sitemap-0.xml.
+- Brak blokad publikacji. Jednorazowe zadanie zakończone; nie publikować ponownie tego tematu w dzisiejszym slocie.

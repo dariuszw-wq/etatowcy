@@ -2,10 +2,11 @@
 
 Jedna linia na artykuł. Sprawdzaj przed wyborem nowego tematu.
 
-Przed wyborem tematu przeczytaj [Plan publikacji artykułów](plan-publikacji-artykulow.md). Temat kontroli PIP w agencji zatrudnienia zajmuje slot 03.12.2026 o 09:00; przygotowane PL/EN/ES, trwa wdrożenie. Nie przygotowuj duplikatu. Potwierdzenie publikacji i adresy zostaną dopisane po kontroli produkcji.
+Przed wyborem tematu przeczytaj [Plan publikacji artykułów](plan-publikacji-artykulow.md). Slot 03.12.2026 o 09:00 został wykonany: kontrola PIP w agencji zatrudnienia, PL/EN/ES; wdrożenie 09:07:17 Europe/Warsaw, publiczne adresy sprawdzone. Nie przygotowuj duplikatu.
 
 | data | slug | tytuł | źródło |
 |---|---|---|---|
+| 2026-12-03 | kontrola-pip-agencja-zatrudnienia-utrudnianie | Kontrola PIP w agencji zatrudnienia: współpraca i zastrzeżenia | DGP, Patrycja Otto, 30.11.2026; ustawa o PIP Dz.U. 2024 poz. 1712 ze zm., art. 23–27 i 31; k.p. Dz.U. 2026 poz. 1245, art. 283; k.k. Dz.U. 2026 poz. 1342 ze zm., art. 1, 8–9, 225 § 2; ELI/API Sejmu; PL/EN/ES; publikacja 09:07:17 Europe/Warsaw, HTTP 200 i treść potwierdzone, commit e179806 |
 | 2026-09-21 | minimalna-stawka-2027 | Minimalna stawka godzinowa w 2027 r. — co zmienia się dla pracowników tymczasowych | przykład startowy |
 | 2026-09-14 | zezwolenie-czy-oswiadczenie | Zezwolenie na pracę czy oświadczenie — którą ścieżkę wybrać | przykład startowy |
 | 2026-09-07 | sezon-2026-podsumowanie | Sezon 2026 na rynku pracy tymczasowej — trzy rzeczy, które zostaną | przykład startowy |
