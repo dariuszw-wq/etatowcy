@@ -27,7 +27,9 @@ const year = new Date().getFullYear();
       <li><a href={href(lang, 'contact')}>{tr('nav.contact')}</a></li>
       <li><a href={href(lang, 'privacy')}>{tr('footer.privacy')}</a></li>
     </ul>
-    <p class="small copy">© {year} Etatowcy. {tr('footer.rights')}</p>
+    <p class="small copy">© {year} {site.brand}. {tr('footer.rights')}<br>
+      <span class="operator">{tr('footer.operator')}: {site.legalName}, {site.address}, NIP {site.nip}</span>
+    </p>
   </div>
 </footer>
 <style>
@@ -41,5 +43,6 @@ const year = new Date().getFullYear();
   .links a{font:500 14px/20px var(--font-sans);color:var(--ink-muted)}
   .links a:hover{color:var(--ink)}
   .copy{grid-column:1/-1}
+  .operator{color:var(--ink-muted);font-size:.9em}
   @media (max-width:800px){.inner{grid-template-columns:1fr}}
 </style>

@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { type Lang, locales, t, href, type RouteKey } from '../i18n/ui';
+import { site as siteCfg } from '../config';
 
 interface Props {
   lang: Lang;
@@ -34,7 +35,16 @@ const ogLocale = { pl: 'pl_PL', en: 'en_GB', es: 'es_ES' }[lang];
 const org = {
   '@context': 'https://schema.org',
   '@type': 'EmploymentAgency',
-  name: 'Etatowcy',
+  name: siteCfg.brand,
+  legalName: siteCfg.legalName,
+  taxID: siteCfg.nip,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Aleje Jerozolimskie 109',
+    postalCode: '02-011',
+    addressLocality: 'Warszawa',
+    addressCountry: 'PL',
+  },
   url: site + href(lang),
   logo: site + base + 'etatowcy-logo-blue.svg',
   areaServed: 'PL',

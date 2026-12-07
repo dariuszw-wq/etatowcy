@@ -9,6 +9,12 @@ export const site = {
    * Pusty = formularz otwiera program pocztowy (mailto).
    */
   formEndpoint: import.meta.env.PUBLIC_FORM_ENDPOINT ?? '',
-  /** Nazwa firmy do stopki i polityki prywatności. */
-  legalName: 'Etatowcy',
+  /** Marka serwisu (nazwa handlowa) — używana w logo, tytułach i stopce. */
+  brand: 'Etatowcy',
+  /** Operator serwisu i administrator danych — pełna nazwa podmiotu. */
+  legalName: 'Yondalabs sp. z o.o.',
+  /** NIP operatora. */
+  nip: '9512621721',
+  /** Adres siedziby operatora — jedna linia. */
+  address: 'Aleje Jerozolimskie 109, 02-011 Warszawa',
 };
