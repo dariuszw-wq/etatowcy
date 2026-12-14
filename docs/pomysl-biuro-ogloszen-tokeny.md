@@ -19,6 +19,19 @@ Opłata jest za **tokeny, czyli za dostęp do treści ogłoszeń** — za czytan
 w postaci zatrudnienia. Serwis nie obiecuje pośrednictwa, nie kojarzy stron i nie bierze
 prowizji od zawartej umowy; sprzedaje wyłącznie dostęp do informacji.
 
+## Strumienie przychodu
+
+Stan na 14.12.2026, według ustaleń Dariusza:
+
+| Źródło | Czego dotyczy | Kto płaci |
+|---|---|---|
+| **Tokeny** | dostęp do treści ogłoszeń, odsłonięcie danych kontaktowych | czytający ogłoszenia |
+| **Pozycjonowanie ogłoszenia** | wyróżnienie i wyższa pozycja ogłoszenia w serwisie | ogłoszeniodawca |
+| **Przygotowanie oferty pracy** | profesjonalne zredagowanie ogłoszenia | pracodawca |
+| **Przygotowanie CV** | profesjonalne zredagowanie CV | kandydat |
+
+Dodanie samego ogłoszenia pozostaje bezpłatne — wszystkie cztery pozycje są usługami dodatkowymi.
+
 ## Dlaczego to może działać
 
 - Bezpłatne wystawienie ogłoszenia znosi barierę wejścia — treść buduje się sama, a to ona
@@ -40,13 +53,21 @@ Lista jest robocza, do uzupełnienia przy decyzji:
    gdzie przebiega granica między udostępnianiem treści a pośrednictwem (m.in. czy serwis
    selekcjonuje, dopasowuje albo poleca ogłoszenia konkretnym użytkownikom) oraz czy po stronie
    osoby szukającej pracy nie powstaje opłata zakazana przepisami o promocji zatrudnienia.
+   Osobno sprawdzić **płatne przygotowanie CV**: to jedyna pozycja cennika, w której płaci
+   kandydat, a więc sytuacja inna niż sama sprzedaż dostępu do treści.
    **Do analizy prawnej ze źródłami — nie rozstrzygać z pamięci.** Rozstrzygnąć **jako pierwsze**,
    bo przesądza o konstrukcji całego modelu.
 2. **Dane osobowe.** Ogłoszenie pracownika to dane osobowe, a odsłanianie kontaktu to ich
    udostępnianie. Potrzebna podstawa przetwarzania, zakres zgody, czas przechowywania,
    zasady usuwania ogłoszeń i obsługa żądań z RODO.
-3. **Płatności.** Operator płatności, faktury, regulamin sprzedaży tokenów, zwroty,
-   termin ważności tokenów.
+3. **Płatności.** Operator płatności, faktury, regulamin sprzedaży tokenów i pozostałych usług,
+   zwroty, termin ważności tokenów, cennik.
+3a. **Oznaczanie płatnego pozycjonowania.** Ogłoszenie wypromowane za opłatą musi być widocznie
+   oznaczone jako płatne — do ustalenia sposób oznaczenia i jego podstawa (prawo konsumenckie,
+   przepisy o nieuczciwych praktykach rynkowych).
+3b. **Usługi redakcyjne.** Przygotowanie oferty pracy i CV to praca człowieka albo narzędzia AI —
+   do ustalenia: kto to wykonuje, jaki jest czas realizacji, co z odpowiedzialnością za treść
+   i z danymi kandydata powierzanymi do opracowania.
 4. **Nadużycia.** Weryfikacja ogłoszeniodawców, ochrona przed wyłudzaniem danych kandydatów
    i przed firmami zbierającymi kontakty hurtowo.
 5. **Technika.** Serwis stoi na Astro i GitHub Pages — stronach statycznych. Konta
