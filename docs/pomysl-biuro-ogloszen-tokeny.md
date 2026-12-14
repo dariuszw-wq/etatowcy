@@ -14,6 +14,11 @@ Etatowcy.pl staje się **biurem ogłoszeń dwustronnym**:
 drugiej strony — dostęp kupuje się za **tokeny**. Kto chce zadzwonić albo napisać do autora
 ogłoszenia, zużywa token.
 
+**Doprecyzowanie Dariusza (14.12.2026):** serwis **nie pobiera opłaty za znalezienie pracy**.
+Opłata jest za **tokeny, czyli za dostęp do treści ogłoszeń** — za czytanie, nie za skutek
+w postaci zatrudnienia. Serwis nie obiecuje pośrednictwa, nie kojarzy stron i nie bierze
+prowizji od zawartej umowy; sprzedaje wyłącznie dostęp do informacji.
+
 ## Dlaczego to może działać
 
 - Bezpłatne wystawienie ogłoszenia znosi barierę wejścia — treść buduje się sama, a to ona
@@ -27,11 +32,16 @@ ogłoszenia, zużywa token.
 
 Lista jest robocza, do uzupełnienia przy decyzji:
 
-1. **Status prawny przedsięwzięcia.** Czy odpłatne pośredniczenie w kontakcie między pracodawcą
-   a kandydatem to pośrednictwo pracy w rozumieniu ustawy o promocji zatrudnienia — a jeśli tak,
-   co z wpisem do KRAZ i z zakazem pobierania opłat od osoby szukającej pracy.
-   To pytanie przesądza o całym modelu przychodowym po stronie pracowników
-   i musi zostać rozstrzygnięte **jako pierwsze**.
+1. **Kwalifikacja prawna usługi.** Założenie Dariusza: to sprzedaż dostępu do treści
+   (usługa świadczona drogą elektroniczną), a nie pośrednictwo pracy — opłata jest za czytanie
+   ogłoszeń, nie za znalezienie zatrudnienia.
+   Do sprawdzenia przed startem: czy przy faktycznym sposobie działania serwisu ta kwalifikacja
+   się obroni. O kwalifikacji decyduje treść usługi, a nie nazwa opłaty, więc trzeba ustalić,
+   gdzie przebiega granica między udostępnianiem treści a pośrednictwem (m.in. czy serwis
+   selekcjonuje, dopasowuje albo poleca ogłoszenia konkretnym użytkownikom) oraz czy po stronie
+   osoby szukającej pracy nie powstaje opłata zakazana przepisami o promocji zatrudnienia.
+   **Do analizy prawnej ze źródłami — nie rozstrzygać z pamięci.** Rozstrzygnąć **jako pierwsze**,
+   bo przesądza o konstrukcji całego modelu.
 2. **Dane osobowe.** Ogłoszenie pracownika to dane osobowe, a odsłanianie kontaktu to ich
    udostępnianie. Potrzebna podstawa przetwarzania, zakres zgody, czas przechowywania,
    zasady usuwania ogłoszeń i obsługa żądań z RODO.
