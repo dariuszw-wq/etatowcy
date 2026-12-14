@@ -3,7 +3,7 @@
 Jedna lista spraw niezamkniętych dla etatowcy.pl. Aktualizować przy każdym zamknięciu pozycji;
 pozycję zrobioną przenosić do sekcji „Zamknięte" z datą, nie kasować.
 
-Stan na: **2026-12-12**
+Stan na: **2026-12-14**
 
 ---
 
@@ -89,7 +89,18 @@ Kopia strefy jest w tym samym pliku.
 
 ---
 
-## 5. Obserwacje bez pilności
+## 5. Pomysł: biuro ogłoszeń z tokenami — do rozmowy 21.12.2026
+
+**Nic nierealizowane, czeka na decyzję.** Ogłoszenia pracodawców i pracowników za darmo,
+płatne tokenami odsłanianie danych kontaktowych. Opis i lista spraw do rozstrzygnięcia:
+[pomysl-biuro-ogloszen-tokeny.md](pomysl-biuro-ogloszen-tokeny.md).
+
+Pierwsze pytanie do rozstrzygnięcia: czy to pośrednictwo pracy w rozumieniu ustawy
+o promocji zatrudnienia — przesądza o całym modelu przychodowym.
+
+---
+
+## 6. Obserwacje bez pilności
 
 - **DMARC `p=none`** — sama polityka raportowania, bez egzekwowania. Zaostrzenie do `quarantine`
   wymaga wcześniejszej analizy raportów. Osobne zadanie, nie ruszać w biegu.
