@@ -19,6 +19,26 @@ Opłata jest za **tokeny, czyli za dostęp do treści ogłoszeń** — za czytan
 w postaci zatrudnienia. Serwis nie obiecuje pośrednictwa, nie kojarzy stron i nie bierze
 prowizji od zawartej umowy; sprzedaje wyłącznie dostęp do informacji.
 
+## Zasada nadrzędna: pełna automatyzacja
+
+**Ustalenie Dariusza z 14.12.2026.** Cały serwis ma działać **bez pracy ręcznej** — od wystawienia
+ogłoszenia, przez zakup i zużycie tokenów, po usługi redakcyjne. Dariusz **zgadza się na
+przebudowę architektury**, jeżeli obecna na to nie pozwala.
+
+Co to znaczy w praktyce:
+
+- **Rejestracja i ogłoszenia** — użytkownik zakłada konto i publikuje sam, bez akceptacji ręcznej.
+  Moderacja automatyczna, ręczna najwyżej jako reakcja na zgłoszenie.
+- **Płatności** — zakup tokenów księguje się sam (webhook od operatora płatności),
+  faktura wystawia się i wysyła automatycznie.
+- **Odsłanianie kontaktów** — token pobiera się natychmiast, kontakt pokazuje od razu.
+- **Pozycjonowanie ogłoszenia** — po opłacie wyróżnienie włącza się i wygasa samo.
+- **Przygotowanie oferty pracy i CV** — generowane automatycznie (AI), bez kolejki do człowieka.
+  Do ustalenia, czy potrzebna jest kontrola jakości przed wydaniem gotowego dokumentu.
+
+Konsekwencja: **to jest decyzja o zbudowaniu aplikacji, nie o rozbudowie obecnej strony.**
+Patrz punkt 5 w liście poniżej.
+
 ## Strumienie przychodu
 
 Stan na 14.12.2026, według ustaleń Dariusza:
@@ -70,10 +90,14 @@ Lista jest robocza, do uzupełnienia przy decyzji:
    i z danymi kandydata powierzanymi do opracowania.
 4. **Nadużycia.** Weryfikacja ogłoszeniodawców, ochrona przed wyłudzaniem danych kandydatów
    i przed firmami zbierającymi kontakty hurtowo.
-5. **Technika.** Serwis stoi na Astro i GitHub Pages — stronach statycznych. Konta
-   użytkowników, baza ogłoszeń i płatności wymagają backendu, czyli zmiany architektury
-   albo dołożenia osobnej usługi. To nie jest rozbudowa obecnego kodu, tylko drugi projekt
-   obok niego.
+5. **Technika — przebudowa przesądzona.** Serwis stoi na Astro i GitHub Pages — stronach
+   statycznych, które nie obsłużą kont, bazy ogłoszeń ani płatności. Przy wymogu pełnej
+   automatyzacji potrzebny jest backend z bazą danych, uwierzytelnianiem, obsługą płatności
+   i webhooków oraz integracją z modelem AI do usług redakcyjnych.
+   Do wyboru przy decyzji: czy obecna strona (artykuły, SEO, pozycje w Google) zostaje jako
+   część treściowa obok aplikacji, czy całość przenosi się na nową platformę. **Nie tracić
+   dorobku SEO** — adresy artykułów muszą zostać albo dostać przekierowania.
+   **To nie jest rozbudowa obecnego kodu, tylko budowa aplikacji obok niego albo zamiast niego.**
 6. **Regulamin.** Serwis dotąd nie ma żadnego regulaminu (patrz [zadania-otwarte.md](zadania-otwarte.md));
    przy tym modelu staje się obowiązkowy.
 
