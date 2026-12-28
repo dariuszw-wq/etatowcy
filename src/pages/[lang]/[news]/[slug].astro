@@ -46,6 +46,7 @@ const crumbs = breadcrumb(site, lang, 'news', 'nav.news', d.title, slug);
         {date} · {d.readingTime} {tr('news.min')}
       </p>
       <h1 class="disp h1">{d.title}</h1>
+      <a style="display:inline-flex;align-items:center;padding:10px 16px;margin:12px 0;background:#145ac4;color:white;border-radius:8px;font:600 15px/1.5 system-ui;text-decoration:none" href={"https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(article.mainEntityOfPage)} target="_blank" rel="noopener noreferrer">{{pl:"Udostępnij na Facebooku",en:"Share on Facebook",es:"Compartir en Facebook",de:"Auf Facebook teilen",fr:"Partager sur Facebook",ru:"Поделиться в Facebook"}[lang]}</a>
       <p class="lead">{d.excerpt}</p>
       {/* Opis grafiki żyje w alt — powtórzony jako podpis byłby czytany przez czytnik ekranu dwa razy. */}
       {d.image && (
